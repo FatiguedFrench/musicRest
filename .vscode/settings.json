@@ -1,0 +1,7 @@
+{
+	"files.autoSave": "afterDelay",
+	"editor.tabSize": 4,
+	"editor.wrapOnEscapedLineFeeds": true,
+	"editor.detectIndentation": false,
+	"editor.insertSpaces": true
+}

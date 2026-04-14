@@ -9,9 +9,8 @@ class Database{
     private $username = DB_USER;
     private $password = DB_PASS;
     private $charset = DB_CHARSET;
-    public $conn;
+    public $conn = null;
     public function getConnection(){
-        $this->conn = null;
         try{
             $dsn = "mysql:host=$this->host;dbname=$this->db_name";
             $this->conn = new PDO($dsn, $this->username, $this->password);
@@ -23,4 +22,3 @@ class Database{
         return $this->conn;
     }
 }
-
